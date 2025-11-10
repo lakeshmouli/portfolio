@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lakesh Mouli V. - VLSI Engineer Portfolio</title>
+    <!-- Load Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Load Inter font family -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8fafc; /* Light Slate */
+        }
+        .section-padding {
+            padding-top: 5rem;
+            padding-bottom: 5rem;
+        }
+        .tech-bg {
+            background-color: #0f172a; /* Dark Slate for contrast */
+            color: #f8fafc;
+        }
+    </style>
+</head>
+<body class="text-gray-800">
+
+    <!-- Header & Navigation -->
+    <nav class="sticky top-0 z-50 bg-white shadow-lg">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-16">
+                <!-- Logo/Name -->
+                <a href="#home" class="text-2xl font-extrabold text-cyan-600 hover:text-cyan-800 transition duration-300">
+                    Lakesh V. <span class="text-sm text-gray-500 font-normal ml-1">VLSI</span>
+                </a>
+
+                <!-- Desktop Menu -->
+                <div class="hidden sm:ml-6 sm:flex sm:space-x-4 font-medium">
+                    <a href="#home" class="text-gray-700 hover:text-cyan-600 px-3 py-2 rounded-md transition duration-300">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-cyan-600 px-3 py-2 rounded-md transition duration-300">About</a>
+                    <a href="#skills" class="text-gray-700 hover:text-cyan-600 px-3 py-2 rounded-md transition duration-300">Skills</a>
+                    <a href="#projects" class="text-gray-700 hover:text-cyan-600 px-3 py-2 rounded-md transition duration-300">Projects</a>
+                    <a href="#internships" class="text-gray-700 hover:text-cyan-600 px-3 py-2 rounded-md transition duration-300">Internships</a>
+                    <a href="#certifications" class="text-gray-700 hover:text-cyan-600 px-3 py-2 rounded-md transition duration-300">Certifications</a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" type="button" class="sm:hidden p-2 rounded-md text-gray-500 hover:text-gray-700 hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-cyan-500" aria-controls="mobile-menu" aria-expanded="false">
+                    <!-- Hamburger icon -->
+                    <svg class="h-6 w-6" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu (Hidden) -->
+        <div class="sm:hidden hidden" id="mobile-menu">
+            <div class="pt-2 pb-3 space-y-1">
+                <a href="#home" class="block px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-50">Home</a>
+                <a href="#about" class="block px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-50">About</a>
+                <a href="#skills" class="block px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-50">Skills</a>
+                <a href="#projects" class="block px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-50">Projects</a>
+                <a href="#internships" class="block px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-50">Internships</a>
+                <a href="#certifications" class="block px-3 py-2 text-base font-medium text-gray-700 hover:bg-gray-50">Certifications</a>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section-padding tech-bg text-center">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="flex flex-col items-center">
+                    <div class="w-32 h-32 rounded-full overflow-hidden border-4 border-cyan-500 shadow-2xl mb-6">
+                        <!-- Placeholder for a profile picture -->
+                        <img src="https://placehold.co/128x128/0891b2/ffffff?text=LMV" alt="Lakesh Mouli Veeramalla Profile" class="w-full h-full object-cover">
+                    </div>
+                    <h2 class="text-5xl font-extrabold tracking-tight text-white sm:text-6xl">
+                        Lakesh Mouli Veeramalla
+                    </h2>
+                    <p class="mt-4 text-2xl text-cyan-400 font-light">
+                        VLSI Design Engineer | Semiconductor Enthusiast
+                    </p>
+                    <p class="mt-6 text-lg max-w-2xl text-gray-300">
+                        Dedicated to the physical realization of high-performance digital and mixed-signal circuits, specializing in cutting-edge fabrication technologies and design automation.
+                    </p>
+                    <div class="mt-8 flex justify-center space-x-4">
+                        <a href="#projects" class="py-3 px-8 text-lg font-semibold rounded-lg bg-cyan-600 text-white shadow-lg hover:bg-cyan-700 transition duration-300 transform hover:scale-105">
+                            View Projects
+                        </a>
+                        <a href="mailto:lakeshmouli.sd@gmail.com" class="py-3 px-8 text-lg font-semibold rounded-lg border-2 border-cyan-500 text-cyan-400 hover:bg-cyan-500 hover:text-white transition duration-300 transform hover:scale-105">
+                            Contact Me
+                        </a>
+                    </div>
+
+                    <!-- Social Media Links -->
+                    <div class="mt-8 flex justify-center space-x-6 text-cyan-400">
+                        <a href="https://github.com/lakeshmouli" target="_blank" class="hover:text-white transition duration-300" title="GitHub Profile">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.75-1-4 .26-1.57.32-3.25-.5-5.5 0 0-1.5 0-3 1.5a7.3 7.3 0 0 0-4 0c-1.5-1.5-3-1.5-3-1.5-.78 2.25-.72 3.93-.5 5.5-1.2.58-2 1.5-2 3-1.04 1-1 3.5 0 5.5a4.8 4.8 0 0 0-1 3.5v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                        </a>
+                        <a href="https://www.linkedin.com/in/lakesh-mouli-v-7b1823212/" target="_blank" class="hover:text-white transition duration-300" title="LinkedIn Profile">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                        </a>
+                        <a href="https://www.geeksforgeeks.org/user/20mh1a04f7/" target="_blank" class="hover:text-white transition duration-300" title="GeeksforGeeks Profile">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-code-2"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
+                        </a>
+                        <a href="https://leetcode.com/u/lakesh_mouli/" target="_blank" class="hover:text-white transition duration-300" title="LeetCode Profile">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bar-chart"><line x1="12" x2="12" y1="20" y2="10"/><line x1="18" x2="18" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="16"/></svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section-padding bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-gray-900 text-center mb-12 border-b-2 border-cyan-500 pb-2 inline-block mx-auto">About Me</h2>
+                <div class="max-w-4xl mx-auto text-lg leading-relaxed text-gray-700 space-y-6">
+                    <p>I am a passionate and results-driven VLSI Engineer with a strong foundation in both front-end and back-end ASIC design flows. My expertise lies in architecting, implementing, and verifying complex digital systems from specification to tape-out readiness.</p>
+                    <p>My core focus is optimizing chip performance, area, and power (PPA) while ensuring robust functionality under various process, voltage, and temperature (PVT) corners. I am proficient with industry-standard EDA tools from Synopsys and Cadence, and deeply understand timing closure (STA), floorplanning, and design for testability (DFT).</p>
+                    <p>I thrive in challenging environments and am committed to continuous learning in the rapidly evolving landscape of semiconductor technology, particularly in high-speed I/O and low-power architectures.</p>
+                    <div class="flex justify-center mt-10">
+                        <a href="mailto:lakeshmouli.sd@gmail.com" class="text-cyan-600 font-semibold hover:text-cyan-800 transition duration-300 flex items-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
+                            </svg>
+                            lakeshmouli.sd@gmail.com
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section-padding tech-bg">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-white text-center mb-12 border-b-2 border-cyan-500 pb-2 inline-block mx-auto">Technical Skills</h2>
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 max-w-6xl mx-auto">
+                    <!-- Skill Category 1: Design & Languages -->
+                    <div class="bg-gray-800 p-6 rounded-xl shadow-xl hover:shadow-cyan-500/30 transition duration-300">
+                        <h3 class="text-xl font-bold text-cyan-400 mb-3">Languages & HDLs</h3>
+                        <ul class="space-y-2 text-gray-300 text-sm">
+                            <li>SystemVerilog / Verilog</li>
+                            <li>VHDL (Intermediate)</li>
+                            <li>C / C++</li>
+                            <li>Tcl / Perl Scripting</li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Category 2: EDA Tools -->
+                    <div class="bg-gray-800 p-6 rounded-xl shadow-xl hover:shadow-cyan-500/30 transition duration-300">
+                        <h3 class="text-xl font-bold text-cyan-400 mb-3">EDA Tools (Cadence/Synopsys)</h3>
+                        <ul class="space-y-2 text-gray-300 text-sm">
+                            <li>Synthesis (DC)</li>
+                            <li>Static Timing Analysis (PrimeTime)</li>
+                            <li>Layout (Innovus)</li>
+                            <li>Simulation (VCS, Incisive)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Category 3: Design Flow -->
+                    <div class="bg-gray-800 p-6 rounded-xl shadow-xl hover:shadow-cyan-500/30 transition duration-300">
+                        <h3 class="text-xl font-bold text-cyan-400 mb-3">ASIC Flow & Concepts</h3>
+                        <ul class="space-y-2 text-gray-300 text-sm">
+                            <li>Physical Design (Floorplan, P&R)</li>
+                            <li>Timing Closure (Setup/Hold)</li>
+                            <li>Low Power Design (Multi-Vt, Clock Gating)</li>
+                            <li>Design for Testability (DFT)</li>
+                        </ul>
+                    </div>
+
+                    <!-- Skill Category 4: Verification -->
+                    <div class="bg-gray-800 p-6 rounded-xl shadow-xl hover:shadow-cyan-500/30 transition duration-300">
+                        <h3 class="text-xl font-bold text-cyan-400 mb-3">Verification & Methodology</h3>
+                        <ul class="space-y-2 text-gray-300 text-sm">
+                            <li>UVM Methodology</li>
+                            <li>Functional Coverage</li>
+                            <li>Assertion Based Verification (SVA)</li>
+                            <li>VLSI Interconnect (NoC)</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section-padding bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-gray-900 text-center mb-12 border-b-2 border-cyan-500 pb-2 inline-block mx-auto">Key Projects</h2>
+                <div class="space-y-12 max-w-5xl mx-auto">
+                    <!-- Project 1 -->
+                    <div class="p-8 border border-gray-200 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                        <h3 class="text-2xl font-bold text-cyan-700 mb-2">Pipelined RISC-V Processor Core</h3>
+                        <p class="text-sm text-gray-500 mb-4">VLSI Design & Verification | 6-month capstone project</p>
+                        <p class="text-gray-700 mb-4">Designed and implemented a 5-stage pipelined, 32-bit RISC-V CPU core (RV32I instruction set) in Verilog. Focused on minimizing critical path delay to achieve a target frequency of $500 \text{MHz}$.</p>
+                        <ul class="flex flex-wrap gap-2 text-xs font-semibold">
+                            <li class="bg-cyan-100 text-cyan-800 px-3 py-1 rounded-full">Verilog</li>
+                            <li class="bg-cyan-100 text-cyan-800 px-3 py-1 rounded-full">Synthesis (DC)</li>
+                            <li class="bg-cyan-100 text-cyan-800 px-3 py-1 rounded-full">STA</li>
+                            <li class="bg-cyan-100 text-cyan-800 px-3 py-1 rounded-full">UVM Testbench</li>
+                        </ul>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="p-8 border border-gray-200 rounded-xl shadow-md hover:shadow-lg transition duration-300">
+                        <h3 class="text-2xl font-bold text-cyan-700 mb-2">High-Speed SerDes Physical Implementation</h3>
+                        <p class="text-sm text-gray-500 mb-4">Physical Design | Academic Research</p>
+                        <p class="text-gray-700 mb-4">Executed the complete physical design flow for a $10 \text{Gbps}$ serializer-deserializer block. Tasks included power planning, clock tree synthesis (CTS) using low-skew H-tree, and achieving $100\%$ timing closure using PrimeTime.</p>
+                        <ul class="flex flex-wrap gap-2 text-xs font-semibold">
+                            <li class="bg-cyan-100 text-cyan-800 px-3 py-1 rounded-full">Innovus</li>
+                            <li class="bg-cyan-100 text-cyan-800 px-3 py-1 rounded-full">PrimeTime</li>
+                            <li class="bg-cyan-100 text-cyan-800 px-3 py-1 rounded-full">CTS</li>
+                            <li class="bg-cyan-100 text-cyan-800 px-3 py-1 rounded-full">Low Power Optimization</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Internships Section -->
+        <section id="internships" class="section-padding tech-bg">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-white text-center mb-12 border-b-2 border-cyan-500 pb-2 inline-block mx-auto">Internships</h2>
+                <div class="space-y-10 max-w-4xl mx-auto">
+                    <!-- Internship 1 -->
+                    <div class="bg-gray-800 p-6 rounded-xl shadow-xl border-l-4 border-cyan-500">
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="text-2xl font-bold text-white">Verification Engineering Intern</h3>
+                            <span class="text-sm font-medium text-gray-400">June 2023 - Dec 2023</span>
+                        </div>
+                        <p class="text-cyan-400 text-lg mb-3">Global Semiconductor Solutions (Mock Company)</p>
+                        <ul class="list-disc list-inside space-y-2 text-gray-300 ml-4">
+                            <li>Developed and maintained UVM testbenches for a new generation memory controller IP.</li>
+                            <li>Authored SystemVerilog Assertions (SVA) to improve formal verification coverage of interface protocols.</li>
+                            <li>Achieved $100\%$ line, toggle, and functional coverage for the control register block.</li>
+                        </ul>
+                    </div>
+
+                    <!-- Internship 2 -->
+                    <div class="bg-gray-800 p-6 rounded-xl shadow-xl border-l-4 border-cyan-500">
+                        <div class="flex justify-between items-center mb-2">
+                            <h3 class="text-2xl font-bold text-white">Physical Design Flow Assistant</h3>
+                            <span class="text-sm font-medium text-gray-400">Jan 2023 - May 2023</span>
+                        </div>
+                        <p class="text-cyan-400 text-lg mb-3">University Research Lab</p>
+                        <ul class="list-disc list-inside space-y-2 text-gray-300 ml-4">
+                            <li>Assisted in running automated physical design scripts (Tcl) for various test chips in $45 \text{nm}$ technology.</li>
+                            <li>Analyzed STA reports (PrimeTime) and suggested optimization techniques for high-fanout nets.</li>
+                            <li>Gained hands-on experience with LEF/DEF formats and standard cell libraries.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Certifications Section -->
+        <section id="certifications" class="section-padding bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-4xl font-bold text-gray-900 text-center mb-12 border-b-2 border-cyan-500 pb-2 inline-block mx-auto">Certifications & Training</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 max-w-4xl mx-auto">
+                    <!-- Cert 1 (Original) -->
+                    <div class="p-6 bg-gray-50 rounded-xl shadow-md border-t-4 border-cyan-600">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Advanced UVM Verification Methodology</h3>
+                        <p class="text-sm text-cyan-600 mb-2">Training Provider Institute (TP-I)</p>
+                        <p class="text-gray-600 text-sm">Comprehensive training in building scalable, reusable, and portable testbenches using the Universal Verification Methodology (UVM).</p>
+                    </div>
+
+                    <!-- Cert 2 (Original) -->
+                    <div class="p-6 bg-gray-50 rounded-xl shadow-md border-t-4 border-cyan-600">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Low Power VLSI Design Techniques</h3>
+                        <p class="text-sm text-cyan-600 mb-2">EDA Tool Vendor Certification (Synopsys/Cadence)</p>
+                        <p class="text-gray-600 text-sm">Certified proficiency in using CPF/UPF, multi-voltage design, and advanced power-gating implementation.</p>
+                    </div>
+
+                    <!-- Cert 3 (Original) -->
+                    <div class="p-6 bg-gray-50 rounded-xl shadow-md border-t-4 border-cyan-600">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Static Timing Analysis (STA) Mastery</h3>
+                        <p class="text-sm text-cyan-600 mb-2">Self-Study and Project-Based Learning</p>
+                        <p class="text-gray-600 text-sm">Deep understanding of timing constraints, false paths, multi-cycle paths, and sign-off timing closure.</p>
+                    </div>
+
+                    <!-- Cert 4 (Original) -->
+                    <div class="p-6 bg-gray-50 rounded-xl shadow-md border-t-4 border-cyan-600">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">Python for Scripting and Automation</h3>
+                        <p class="text-sm text-cyan-600 mb-2">Online Course Completion</p>
+                        <p class="text-gray-600 text-sm">Applied Python for log file parsing, data extraction, and automating EDA tool workflows.</p>
+                    </div>
+                    
+                    <!-- Cert 5 (NEW) -->
+                    <div class="p-6 bg-gray-50 rounded-xl shadow-md border-t-4 border-cyan-600">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">AWS Certified Cloud Practitioner</h3>
+                        <p class="text-sm text-cyan-600 mb-2">Amazon Web Services (AWS)</p>
+                        <p class="text-gray-600 text-sm">Validated foundational understanding of AWS Cloud concepts, services, security, architecture, pricing, and support.</p>
+                    </div>
+
+                    <!-- Cert 6 (NEW) -->
+                    <div class="p-6 bg-gray-50 rounded-xl shadow-md border-t-4 border-cyan-600">
+                        <h3 class="text-xl font-bold text-gray-800 mb-2">PEGA Certified System Architect (CSA)</h3>
+                        <p class="text-sm text-cyan-600 mb-2">Pegasystems</p>
+                        <p class="text-gray-600 text-sm">Certified proficiency in designing and building application solutions using the Pega platform, focusing on workflow and case management.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="tech-bg py-8 mt-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-gray-400">
+            <div class="flex justify-center space-x-6 mb-4">
+                <a href="https://github.com/lakeshmouli" target="_blank" class="hover:text-cyan-400 transition duration-300" title="GitHub">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-github"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.75-1-4 .26-1.57.32-3.25-.5-5.5 0 0-1.5 0-3 1.5a7.3 7.3 0 0 0-4 0c-1.5-1.5-3-1.5-3-1.5-.78 2.25-.72 3.93-.5 5.5-1.2.58-2 1.5-2 3-1.04 1-1 3.5 0 5.5a4.8 4.8 0 0 0-1 3.5v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                </a>
+                <a href="https://www.linkedin.com/in/lakesh-mouli-v-7b1823212/" target="_blank" class="hover:text-cyan-400 transition duration-300" title="LinkedIn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect width="4" height="12" x="2" y="9"/><circle cx="4" cy="4" r="2"/></svg>
+                </a>
+                <a href="https://www.geeksforgeeks.org/user/20mh1a04f7/" target="_blank" class="hover:text-cyan-400 transition duration-300" title="GeeksforGeeks">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-code-2"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg>
+                </a>
+                <a href="https://leetcode.com/u/lakesh_mouli/" target="_blank" class="hover:text-cyan-400 transition duration-300" title="LeetCode">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-bar-chart"><line x1="12" x2="12" y1="20" y2="10"/><line x1="18" x2="18" y1="20" y2="4"/><line x1="6" x2="6" y1="20" y2="16"/></svg>
+                </a>
+            </div>
+            <p>&copy; 2025 Lakesh Mouli V. Portfolio. All rights reserved. | Built with Tailwind CSS.</p>
+            <p class="mt-2 text-sm">VLSI Engineer | lakeshmouli.sd@gmail.com</p>
+        </div>
+    </footer>
+
+    <!-- JavaScript for Mobile Menu Toggle and Smooth Scrolling -->
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+            const mobileMenu = document.getElementById('mobile-menu');
+            const navLinks = document.querySelectorAll('nav a');
+
+            // 1. Mobile Menu Toggle
+            mobileMenuBtn.addEventListener('click', () => {
+                mobileMenu.classList.toggle('hidden');
+            });
+
+            // 2. Smooth Scrolling & Menu Close
+            navLinks.forEach(link => {
+                link.addEventListener('click', (e) => {
+                    const targetId = link.getAttribute('href');
+                    if (targetId.startsWith('#')) {
+                        e.preventDefault();
+                        const targetSection = document.querySelector(targetId);
+                        if (targetSection) {
+                            // Close mobile menu if open
+                            if (!mobileMenu.classList.contains('hidden')) {
+                                mobileMenu.classList.add('hidden');
+                            }
+                            // Scroll smoothly
+                            targetSection.scrollIntoView({ behavior: 'smooth' });
+                        }
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>
